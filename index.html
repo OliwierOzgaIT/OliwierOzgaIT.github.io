@@ -482,7 +482,7 @@
       <div class="stat-label">English, used daily with a remote team</div>
     </div>
     <div>
-      <div class="stat-value">5</div>
+      <div class="stat-value">8</div>
       <div class="stat-label">Projects on GitHub</div>
     </div>
   </div>
@@ -551,6 +551,58 @@
   <div class="section-tag">Portfolio</div>
   <h2>Projects</h2>
   <div class="projects-grid">
+
+    <div class="project-card" style="--accent-color: #58a6ff;">
+      <div class="project-header">
+        <div class="project-title">Office Network Lab</div>
+        <div class="project-links">
+          <a href="https://github.com/OliwierOzgaIT/office-network-lab" target="_blank" rel="noopener" class="project-link">GitHub</a>
+        </div>
+      </div>
+      <p class="project-desc">
+        A small company network in Docker with two subnets, like two VLANs. Kea gives the office PCs their addresses,
+        BIND serves the internal zone company.lan and an iptables router lets the office reach only DNS and the intranet
+        on the server network, with NAT to the internet. A test script checks DHCP, DNS, the firewall rules and the
+        internet, and the README walks through typical tickets such as a stopped DNS server.
+      </p>
+      <div class="project-tags">
+        <span class="tag">Docker</span><span class="tag">Kea DHCP</span><span class="tag">BIND 9</span><span class="tag">iptables</span><span class="tag">NAT</span><span class="tag">Bash</span>
+      </div>
+    </div>
+
+    <div class="project-card" style="--accent-color: #3fb950;">
+      <div class="project-header">
+        <div class="project-title">Helpdesk SQL</div>
+        <div class="project-links">
+          <a href="https://github.com/OliwierOzgaIT/helpdesk-sql" target="_blank" rel="noopener" class="project-link">GitHub</a>
+        </div>
+      </div>
+      <p class="project-desc">
+        A PostgreSQL helpdesk database in Docker with about 400 test tickets and the queries a team lead would run:
+        the open queue, tickets past their SLA, SLA percent by priority, time to close, workload per technician and the
+        same person with the same problem again within 7 days. A morning_report view gives the numbers for the daily stand-up.
+      </p>
+      <div class="project-tags">
+        <span class="tag">PostgreSQL</span><span class="tag">SQL</span><span class="tag">Docker</span>
+      </div>
+    </div>
+
+    <div class="project-card" style="--accent-color: #d29922;">
+      <div class="project-header">
+        <div class="project-title">Windows Health Check</div>
+        <div class="project-links">
+          <a href="https://github.com/OliwierOzgaIT/windows-health-check" target="_blank" rel="noopener" class="project-link">GitHub</a>
+        </div>
+      </div>
+      <p class="project-desc">
+        A PowerShell script for the first minutes of a "my computer is slow" ticket. It checks uptime and pending restarts,
+        RAM and the top processes, free disk space, stopped automatic services, System log errors and the network in
+        order (gateway, internet, DNS), then saves one HTML report with the problems at the top. No admin rights needed.
+      </p>
+      <div class="project-tags">
+        <span class="tag">PowerShell</span><span class="tag">Windows 10/11</span><span class="tag">Event Log</span><span class="tag">Troubleshooting</span>
+      </div>
+    </div>
 
     <div class="project-card" style="--accent-color: #d29922;">
       <div class="project-header">
@@ -670,6 +722,7 @@
         <span class="skill-pill">LAN and Wi-Fi</span><span class="skill-pill">NAT and port forwarding</span>
         <span class="skill-pill">VPN basics</span><span class="skill-pill">nmap</span><span class="skill-pill">traceroute</span>
         <span class="skill-pill">Router configuration</span>
+        <span class="skill-pill">iptables</span><span class="skill-pill">BIND and Kea DHCP</span>
       </div>
     </div>
     <div class="skill-group">
@@ -693,7 +746,7 @@
       <div class="skill-group-label">Tools</div>
       <div class="skill-pills">
         <span class="skill-pill">Git</span><span class="skill-pill">Jira</span><span class="skill-pill">Trello</span>
-        <span class="skill-pill">Excel reporting</span>
+        <span class="skill-pill">Excel reporting</span><span class="skill-pill">SQL (PostgreSQL)</span>
       </div>
     </div>
   </div>

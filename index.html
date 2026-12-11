@@ -482,7 +482,7 @@
       <div class="stat-label">English, used daily with a remote team</div>
     </div>
     <div>
-      <div class="stat-value">9</div>
+      <div class="stat-value">10</div>
       <div class="stat-label">Projects on GitHub</div>
     </div>
   </div>
@@ -551,6 +551,25 @@
   <div class="section-tag">Portfolio</div>
   <h2>Projects</h2>
   <div class="projects-grid">
+
+    <div class="project-card" style="--accent-color: #3fb950;">
+      <div class="project-header">
+        <div class="project-title">WireGuard VPN Lab</div>
+        <div class="project-links">
+          <a href="https://github.com/OliwierOzgaIT/wireguard-vpn-lab" target="_blank" rel="noopener" class="project-link">GitHub</a>
+        </div>
+      </div>
+      <p class="project-desc">
+        A head office and a branch office joined by a WireGuard site-to-site tunnel, plus a laptop for remote work, all in
+        Docker. The branch reaches the whole head office network, the laptop only the intranet page. I checked with
+        tcpdump that only encrypted UDP crosses the internet, blocked head office traffic from leaving the branch outside
+        the tunnel, removed a lost laptop's key for good and fixed an MTU black hole with MSS clamping.
+      </p>
+      <div class="project-tags">
+        <span class="tag">WireGuard</span><span class="tag">iptables</span><span class="tag">tcpdump</span>
+        <span class="tag">Docker</span><span class="tag">Bash</span>
+      </div>
+    </div>
 
     <div class="project-card" style="--accent-color: #bc8cff;">
       <div class="project-header">
@@ -739,7 +758,7 @@
       <div class="skill-pills">
         <span class="skill-pill">TCP/IP</span><span class="skill-pill">DNS</span><span class="skill-pill">DHCP</span>
         <span class="skill-pill">LAN and Wi-Fi</span><span class="skill-pill">NAT and port forwarding</span>
-        <span class="skill-pill">VPN basics</span><span class="skill-pill">nmap</span><span class="skill-pill">traceroute</span>
+        <span class="skill-pill">VPN (WireGuard)</span><span class="skill-pill">nmap</span><span class="skill-pill">traceroute</span>
         <span class="skill-pill">Router configuration</span>
         <span class="skill-pill">iptables</span><span class="skill-pill">BIND and Kea DHCP</span>
       </div>
